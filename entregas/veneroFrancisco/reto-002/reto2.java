@@ -30,7 +30,7 @@ class reto2 {
          System.out.println(billetes50 > 0 ? "Billetes de 50 euros: " + billetes50 : "");
          System.out.println(billetes20 > 0 ? "Billetes de 20 euros: " + billetes20 : "");
          System.out.println(billetes10 > 0 ? "Billetes de 10 euros: " + billetes10 : "");
-         System.out.println(billetes5 > 0 ? "Billetes de 5 euros: " + billetes5 : "") ;
+         System.out.println(billetes5 > 0 ? "Billetes de 5 euros: " + billetes5 : "");
          System.out.println(monedas2 > 0 ? "Monedas de 2 euros: " + monedas2 : "");
          System.out.println(monedas1 > 0 ? "Monedas de 1 euro: " + monedas1 : "");
 
