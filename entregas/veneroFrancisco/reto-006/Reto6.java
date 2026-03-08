@@ -32,7 +32,8 @@ class Reto6 {
         System.out.println(PREGUNTA + ": ");
         respuesta = scanner.nextInt();
         if (respuesta == 1){
-            numeroPorAdivinar = numeroPorAdivinar + primerNumero;}
+            numeroPorAdivinar = numeroPorAdivinar + primerNumero;
+        }
 
         primerNumero = 2;
         System.out.println("+---------------+");
@@ -52,7 +53,8 @@ class Reto6 {
         System.out.println(PREGUNTA + ": ");
         respuesta = scanner.nextInt();
         if (respuesta == 1) {
-            numeroPorAdivinar = numeroPorAdivinar + primerNumero;}
+            numeroPorAdivinar = numeroPorAdivinar + primerNumero;
+        }
 
         primerNumero = 4;
         System.out.println("+---------------+");
@@ -156,7 +158,8 @@ class Reto6 {
         System.out.println(PREGUNTA + ": ");
         respuesta = scanner.nextInt();
         if (respuesta == 1){
-            numeroPorAdivinar = numeroPorAdivinar + primerNumero;}
+            numeroPorAdivinar = numeroPorAdivinar + primerNumero;
+        }
 
             System.out.println("El numero pensado es: " + numeroPorAdivinar);
 
